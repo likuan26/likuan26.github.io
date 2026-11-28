@@ -2,37 +2,37 @@
 const SCHEDULE_DATA = {
   morning: {
     badge: "☀️ 早班巡逻",
-    title: "用粉嫩鼻尖轻触你的脸颊",
-    text: "无论闹钟设在几点，酥糖都会在清晨六点半准时上线。先是轻声发出“咪——呜”的试探，如果人类还没睁眼，就会踏着小碎步在被子上精准踩奶，直到早餐碗被端上餐垫。",
+    title: "用湿漉漉的鼻尖轻触你的脸颊",
+    text: "无论闹钟设在几点，酥糖都会在清晨六点半准时上线。先是摇着尾巴在床边轻声发出“呜——”的撒娇声，如果人类还没睁眼，就会把最喜欢的玩偶叼到被子上，直到早餐碗和牵引绳准备就绪。",
     location: "📍 地点：主卧床头",
-    mood: "💬 心声：“快醒醒，该上早朝啦！”",
+    mood: "💬 心声：“快醒醒，该吃早饭去巡逻啦！”",
   },
   forenoon: {
-    badge: "🕊️ 窗台观察",
-    title: "每天例行的鸟类纪录片时间",
-    text: "吃饱喝足后，酥糖会蹲在飘窗的亚麻垫上，认真观察窗外飞过的麻雀和晃动的树叶。遇到特别近的小鸟时，下巴会发出“咔咔咔”的神奇电报声。",
+    badge: "🕊️ 窗台放风",
+    title: "每天例行的窗外街景观察时间",
+    text: "吃饱喝足后，酥糖会坐在飘窗的亚麻垫上，认真观察窗外飞过的小鸟和楼下的动静。每当听见有趣的声音时，耳朵都会像小雷达一样立刻竖起来，歪着脑袋研究一番。",
     location: "📍 地点：客厅南向飘窗",
-    mood: "💬 心声：“那只小麻雀好像在挑衅本喵。”",
+    mood: "💬 心声：“本汪正在认真守护整个客厅的安全。”",
   },
   afternoon: {
     badge: "🥐 午睡充能",
     title: "太阳照到哪里，就融化在哪里",
-    text: "下午两点半是酥糖电量最省电的模式。它会追着橡木地板上的长方形光斑移动，把自己卷成一块松软的牛角包，偶尔梦里还会抽动两下胡须。",
+    text: "下午两点半是酥糖电量最省电的模式。它会追着橡木地板上的长方形光斑移动，把自己卷成一块松软的牛角包，偶尔梦里还会轻轻蹬两下小短腿。",
     location: "📍 地点：阳光地板 / 针织毯旁",
-    mood: "💬 心声：“呼噜……冻干……别吵我……”",
+    mood: "💬 心声：“呼——呼——……大肉骨头……别吵我……”",
   },
   evening: {
-    badge: "🪶 狩猎高峰",
-    title: "晚餐前的 15 分钟羽毛大作战",
-    text: "傍晚天色刚暗下来，酥糖就会叼着最喜欢的羽毛逗猫棒放到你脚边。先是压低身体左右摇晃准备起跳，接着来一个优雅但偶尔扑空的空中转身。",
+    badge: "🎾 寻宝高峰",
+    title: "晚餐前的 15 分钟丢球大作战",
+    text: "傍晚天色刚暗下来，酥糖就会叼着最喜欢的网球放到你脚边，眼睛亮晶晶地歪头等指令。先是压低前身摇尾巴蓄力，接着一个冲刺把飞出去的球稳稳叼回来。",
     location: "📍 地点：客厅地毯中央",
-    mood: "💬 心声：“快挥起来！我要抓住那根羽毛！”",
+    mood: "💬 心声：“快扔出去！本汪一秒就能接住！”",
   },
   night: {
     badge: "🌙 晚安伴眠",
-    title: "短跑五分钟，然后乖乖贴着你睡",
-    text: "睡前通常会有五分钟“莫名其妙满屋冲刺”的例行运动，发泄完最后一点精力后，它会跳上床尾卷成一团，用稳定又温柔的呼噜声哄你入睡。",
-    location: "📍 地点：枕边与被角",
+    title: "绕着客厅欢快转两圈，然后乖乖贴着你睡",
+    text: "睡前通常会有五分钟“欢快巡逻客厅”的例行运动，发泄完最后一点精力后，它会趴到床边窝成温暖的一团，用平稳又安心的呼吸声陪你入睡。",
+    location: "📍 地点：枕边与床尾脚垫",
     mood: "💬 心声：“今天也辛苦啦，晚安人类。”",
   },
 };
@@ -43,36 +43,36 @@ const INTERACTIONS = {
     points: 3,
     particles: ["💛", "✨", "🐾"],
     speeches: [
-      "耳朵好痒~ 再多揉两下头顶嘛！",
-      "呼噜噜……你的手掌好暖和呀。",
-      "眯起眼睛表示非常满意本场服务！",
+      "耳朵根好舒服~ 再多揉两下头顶嘛！",
+      "尾巴都摇成小螺旋桨啦，你的手掌好暖和呀。",
+      "开心得飞机耳都出来啦，非常满意本场服务！",
     ],
   },
   chin: {
     points: 5,
     particles: ["🧡", "🎵", "💛"],
     speeches: [
-      "就是那里！下巴正中间！咕噜咕噜咕噜——",
+      "就是那里！下巴和脖子这一圈最舒服啦——",
       "哎呀，头都要舒服得仰到天上去了~",
-      "已开启双倍马达呼噜声模式！",
+      "已开启满足哼唧 + 疯狂摇尾模式！",
     ],
   },
   treat: {
     points: 8,
-    particles: ["🐟", "💖", "🌟"],
+    particles: ["🦴", "💖", "🌟"],
     speeches: [
-      "是冻干小鱼干！！你是全世界最好的人类！",
-      "啊呜啊呜……还有第二颗吗？（眨巴大眼睛）",
-      "吃饱了，现在愿意给你摸一分钟肚子！",
+      "是冻干肉干骨头！！你是全世界最好的人类！",
+      "啊呜啊呜……还有第二块吗？（坐直举手手）",
+      "吃饱了，现在愿意给你摸一分钟肚皮！",
     ],
   },
   toy: {
     points: 4,
-    particles: ["🪶", "⚡", "✨"],
+    particles: ["🎾", "⚡", "✨"],
     speeches: [
-      "看我的腾空扑击——呜哇，差点抓到！",
-      "咻——！这根羽毛今天别想逃出我的手掌心！",
-      "玩得好开心，尾巴尖都竖起来啦！",
+      "看我的高速冲刺接球——稳稳叼住啦！",
+      "咻——！这颗小球今天别想滚出我的视线！",
+      "玩得好开心，吐着小舌头笑成一朵花啦！",
     ],
   },
 };
@@ -80,8 +80,8 @@ const INTERACTIONS = {
 const HERO_QUOTES = [
   "今天的阳光刚刚好，适合在地板上摊成一块软绵绵的酥糖饼。",
   "只要你伸出手，我就把毛茸茸的脑袋主动塞进你的掌心里。",
-  "刚刚巡视完整个客厅，一切安全，只差一小块冻干犒劳。",
-  "喵呜~ 别光顾着看屏幕啦，记得多喝水，顺便摸摸我。",
+  "刚刚巡视完整个客厅和阳台，一切安全，只差一小块肉干犒劳。",
+  "汪呜~ 别光顾着看屏幕啦，记得多喝水，顺便带我下楼兜兜风。",
 ];
 
 let affection = 88;
@@ -93,8 +93,8 @@ const navAffectionEl = document.getElementById("nav-affection");
 const affectionValueEl = document.getElementById("affection-value");
 const affectionBarEl = document.getElementById("affection-bar");
 const affectionRankEl = document.getElementById("affection-rank");
-const catSpeechEl = document.getElementById("cat-speech");
-const catAvatarWrapEl = document.getElementById("cat-avatar-wrap");
+const dogSpeechEl = document.getElementById("dog-speech");
+const dogAvatarWrapEl = document.getElementById("dog-avatar-wrap");
 const floatingHeartsEl = document.getElementById("floating-hearts");
 const interactionTotalEl = document.getElementById("interaction-total");
 const soundToggleEl = document.getElementById("sound-toggle");
@@ -103,8 +103,8 @@ const energyFillEl = document.getElementById("energy-fill");
 const liveStatusEl = document.getElementById("live-status");
 const heroMoodQuoteEl = document.getElementById("hero-mood-quote");
 
-// 轻柔的 Web Audio 提示音（纯合成，无外部音频依赖）
-function playSoftMeowSound(type) {
+// 轻快的 Web Audio 提示音（纯合成，无外部音频依赖）
+function playSoftBarkSound(type) {
   if (!soundToggleEl?.checked) return;
   try {
     if (!audioCtx) {
@@ -119,19 +119,19 @@ function playSoftMeowSound(type) {
     const gain = audioCtx.createGain();
     osc.type = type === "chin" ? "sine" : "triangle";
 
-    const baseFreq = type === "treat" ? 580 : type === "toy" ? 640 : 490;
+    const baseFreq = type === "treat" ? 420 : type === "toy" ? 480 : 360;
     osc.frequency.setValueAtTime(baseFreq, now);
-    osc.frequency.exponentialRampToValueAtTime(baseFreq * 1.28, now + 0.08);
-    osc.frequency.exponentialRampToValueAtTime(baseFreq * 0.92, now + 0.22);
+    osc.frequency.exponentialRampToValueAtTime(baseFreq * 1.32, now + 0.06);
+    osc.frequency.exponentialRampToValueAtTime(baseFreq * 0.85, now + 0.18);
 
     gain.gain.setValueAtTime(0.001, now);
-    gain.gain.exponentialRampToValueAtTime(0.08, now + 0.04);
-    gain.gain.exponentialRampToValueAtTime(0.001, now + 0.24);
+    gain.gain.exponentialRampToValueAtTime(0.08, now + 0.03);
+    gain.gain.exponentialRampToValueAtTime(0.001, now + 0.2);
 
     osc.connect(gain);
     gain.connect(audioCtx.destination);
     osc.start(now);
-    osc.stop(now + 0.25);
+    osc.stop(now + 0.22);
   } catch {
     // 忽略浏览器音频限制错误
   }
@@ -171,16 +171,16 @@ function triggerInteraction(actionKey) {
   if (interactionTotalEl) interactionTotalEl.textContent = String(interactionTotal);
 
   const randomSpeech = config.speeches[Math.floor(Math.random() * config.speeches.length)];
-  if (catSpeechEl) catSpeechEl.textContent = randomSpeech;
+  if (dogSpeechEl) dogSpeechEl.textContent = randomSpeech;
 
-  if (catAvatarWrapEl) {
-    catAvatarWrapEl.classList.remove("purring");
-    void catAvatarWrapEl.offsetWidth;
-    catAvatarWrapEl.classList.add("purring");
+  if (dogAvatarWrapEl) {
+    dogAvatarWrapEl.classList.remove("wagging");
+    void dogAvatarWrapEl.offsetWidth;
+    dogAvatarWrapEl.classList.add("wagging");
   }
 
   spawnParticles(config.particles);
-  playSoftMeowSound(actionKey);
+  playSoftBarkSound(actionKey);
 }
 
 // 绑定互动按钮
